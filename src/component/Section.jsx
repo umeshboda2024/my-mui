@@ -36,7 +36,7 @@ function Section() {
           <Card sx={{ maxWidth: 345, textAlign:"center"}}>
             <CardActionArea>
               <Box sx={{}}>
-                <IoColorPalette size={125} color="blue"/>
+              <IoColorPalette size={80} color="#1976d2" />
               </Box>
                 
               

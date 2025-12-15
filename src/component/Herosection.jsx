@@ -7,7 +7,7 @@ import Typography from "@mui/material/Typography";
 function Herosection() {
   return (
     <>
-      <Box marginTop={5}paddingBottom={15} sx={{borderBottom:"1px solid #524dd3"}}>
+      <Box marginTop={15}paddingBottom={15} sx={{borderBottom:"1px solid #524dd3"}}>
         <Container maxWidth="lg">
           <Box>
             <Grid container spacing={4} alignItems="center">
